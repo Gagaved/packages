@@ -188,6 +188,9 @@ abstract class InAppPurchase2API {
       {SK2ProductPurchaseOptionsMessage? options});
 
   @async
+  bool isIntroductoryOfferEligible(String productId);
+
+  @async
   List<SK2TransactionMessage> transactions();
 
   @async

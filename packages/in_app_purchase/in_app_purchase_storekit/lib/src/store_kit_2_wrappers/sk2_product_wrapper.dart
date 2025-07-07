@@ -379,6 +379,19 @@ class SK2Product {
     return result.convertFromPigeon();
   }
 
+
+  /// The product must be an auto-renewable subscription.
+  static Future<bool> isIntroductoryOfferEligible(
+      String productId,
+      ) async {
+    final bool result = await _hostApi.isIntroductoryOfferEligible(
+      productId,
+    );
+
+    return result;
+  }
+
+
   /// Converts this instance of [SK2Product] to it's pigeon representation [SK2ProductMessage]
   SK2ProductMessage convertToPigeon() {
     return SK2ProductMessage(
